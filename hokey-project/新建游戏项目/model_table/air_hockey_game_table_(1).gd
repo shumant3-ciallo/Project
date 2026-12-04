@@ -1,11 +1,11 @@
 extends Node3D
 
 
-# Called when the node enters the scene tree for the first time.
+# 节点进入场景时打印桌子全局位置，帮助校准边界。
 func _ready() -> void:
 	print(global_position) 
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+# 逐渲染帧回调；delta 是本帧经过的秒数。
 func _process(delta: float) -> void:
 	pass

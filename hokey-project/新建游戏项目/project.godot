@@ -27,10 +27,21 @@ mouseClick={
 "events": [null, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":1,"position":Vector2(208, 39),"global_position":Vector2(222, 112),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
 ]
 }
+reset={
+"deadzone": 0.2,
+"events": [null]
+}
 
 [physics]
 
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=16
 3d/physics_engine="Jolt Physics"
+jolt_physics_3d/simulation/position_steps=4
+jolt_physics_3d/simulation/penetration_slop=0.0005
+jolt_physics_3d/simulation/speculative_contact_distance=0.005
+jolt_physics_3d/simulation/bounce_velocity_threshold=0.1
+jolt_physics_3d/simulation/continuous_cd_max_penetration=0.02
 
 [rendering]
 
